@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastRPGInventory
+  structure:
+    - type: space
+      key: beastrpginventory
+      title: BeastRPGInventory
+      path: beastrpginventory
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
